@@ -591,7 +591,7 @@
 
             <div class="max-w-md mx-auto bg-white p-3 rounded-2xl shadow-xl border-2 border-rose-200">
                 <video class="w-full h-auto rounded-xl" autoplay loop muted playsinline>
-                    <source src="%E0%A6%8F%E0%A6%87+%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BE+%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%A8+%E0%A6%A4%E0%A6%BE%E0%A6%B0+%E0%A6%AA%E0%A6%B0+%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%8B+%E0%A6%9C%E0%A7%80%E0%A6%A8 (1).mp4" type="video/mp4">
+                    <source src="oddhai5.mp4" type="video/mp4">
                 </video>
             </div>
         </section>
@@ -846,7 +846,7 @@
             });
         })();
 
-        // 2. POLAROID SCRAPBOOK GALLERY (10 MEMORIES WITH EXACT USER FILENAMES)
+        // 2. POLAROID SCRAPBOOK GALLERY (10 MEMORIES)
         const memories = [
             {
                 type: 'image',
@@ -906,7 +906,7 @@
             },
             {
                 type: 'image',
-                file: 'Messenger_creation_1C726CDD-DC6C-4B50-B54D-A483B283B295.jpg',
+                file: 'sriti9.jpg',
                 rotate: '-1.4deg',
                 tag: 'স্মৃতি #০৯ • পাশাপাশি পথচলা',
                 caption: '“পাশাপাশি পথচলার এই মুহূর্তগুলোর মতোই, জীবনের প্রতিটি পথে আমি তোমার ছায়া হয়ে থাকতে চাই।” 👣💕'
@@ -1052,7 +1052,10 @@
                 localStorage.setItem('sumaiya_birthday_reply_2026', finalMessage);
             } catch (e) {}
 
-            const fullShareText = `প্রিয় মেহেদী ❤️,\nআমার জন্মদিনের ভালোবাসার বইটি দেখে আমার উত্তর:\n"${finalMessage}"\n— ইতি, সুমাইয়া`;
+            const fullShareText = `প্রিয় মেহেদী ❤️,
+আমার জন্মদিনের ভালোবাসার বইটি দেখে আমার উত্তর:
+"${finalMessage}"
+— ইতি, সুমাইয়া`;
 
             document.getElementById('savedReplyPreview').textContent = `"${finalMessage}"`;
             document.getElementById('whatsappSendBtn').href = `https://wa.me/?text=${encodeURIComponent(fullShareText)}`;
@@ -1062,7 +1065,10 @@
 
         function copyReplyText() {
             const input = document.getElementById('sumaiyaReplyInput').value.trim() || 'শুভ জন্মদিনের এই সুন্দর উপহারটির জন্য অনেক ভালোবাসা মেহেদী! ❤️';
-            const fullShareText = `প্রিয় মেহেদী ❤️,\nআমার জন্মদিনের ভালোবাসার বইটি দেখে আমার উত্তর:\n"${input}"\n— ইতি, সুমাইয়া`;
+            const fullShareText = `প্রিয় মেহেদী ❤️,
+আমার জন্মদিনের ভালোবাসার বইটি দেখে আমার উত্তর:
+"${input}"
+— ইতি, সুমাইয়া`;
 
             const tempArea = document.createElement('textarea');
             tempArea.value = fullShareText;
