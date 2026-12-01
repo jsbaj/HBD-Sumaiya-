@@ -440,7 +440,7 @@
                     ‘ছাড়তে চাই না এই হাত কখনো’ ❤️
                 </p>
                 <div class="relative w-full overflow-hidden rounded-xl shadow-md bg-white flex items-center justify-center fade-in-photo">
-                    <img src="1000111245.jpg" alt="ছাড়তে চাই না এই হাত কখনো" class="w-full h-auto object-contain">
+                    <img src="1000111245.jpg" onerror="this.onerror=null; this.src='https://placehold.co/600x400/ffe4e6/e11d48?text=Sumaiya+%26+Mehedi';" alt="ছাড়তে চাই না এই হাত কখনো" class="w-full h-auto object-contain">
                 </div>
             </div>
 
@@ -942,7 +942,7 @@
                     card.onclick = () => openLightbox(idx);
                     mediaHtml = `
                         <div class="w-full aspect-square overflow-hidden rounded bg-rose-50 relative flex items-center justify-center">
-                            <img id="mem-img-${idx}" src="${item.file}" alt="${item.tag}"
+                            <img id="mem-img-${idx}" src="${item.file}" onerror="this.onerror=null; this.src='https://placehold.co/400x400/ffe4e6/e11d48?text=Memory+${idx+1}';" alt="${item.tag}"
                                  class="w-full h-full object-cover transition duration-500 hover:scale-105">
                         </div>
                     `;
